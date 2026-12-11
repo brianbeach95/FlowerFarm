@@ -16,6 +16,7 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
+      "package": "com.flowerfarm.app",
       "predictiveBackGestureEnabled": false
     },
     "web": {
